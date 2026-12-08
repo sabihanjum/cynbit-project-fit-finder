@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f8f7">
+    <meta name="description" content="Find a practical starting point for your next AI, software, cloud, or marketing project with Cynbit.">
+    <title>Project Fit Finder | Cynbit Technologies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="https://cynbit.in/" aria-label="Cynbit Technologies home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span>cynbit<span class="brand-period">.</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a href="https://cynbit.in/services">Explore services</a>
+        <a class="nav-cta" href="https://cynbit.in/contact">Talk to our team <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> A clearer first step</p>
+        <h1 id="page-title">Big idea? Let's find<br>your <span>starting point.</span></h1>
+        <p class="intro-copy">A few quick answers can help you focus on the right next move. No jargon, no commitment — just a more useful first conversation.</p>
+      </section>
+
+      <section class="finder" aria-label="Project Fit Finder">
+        <div class="finder-main">
+          <div class="step-topline">
+            <p id="step-label" class="step-label">STEP 01 <span>OF 03</span></p>
+            <p id="step-name" class="step-name">Your goal</p>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <span id="progress-bar"></span>
+          </div>
+
+          <form id="finder-form">
+            <fieldset class="step-panel" data-step="0">
+              <legend>What would you like to make happen?</legend>
+              <p class="question-hint">Choose the outcome that matters most right now.</p>
+              <div class="choice-grid">
+                <label class="choice-card">
+                  <input type="radio" name="goal" value="automation">
+                  <span class="choice-icon" aria-hidden="true">✳</span>
+                  <span class="choice-title">Automate repetitive work</span>
+                  <span class="choice-description">Give your team time back with AI and smarter workflows.</span>
+                  <span class="choice-check" aria-hidden="true">✓</span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="goal" value="software">
+                  <span class="choice-icon" aria-hidden="true">⌘</span>
+                  <span class="choice-title">Build or improve a product</span>
+                  <span class="choice-description">Create a web app, platform, or custom software solution.</span>
+                  <span class="choice-check" aria-hidden="true">✓</span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="goal" value="cloud">
+                  <span class="choice-icon" aria-hidden="true">◈</span>
+                  <span class="choice-title">Make our systems scale</span>
+                  <span class="choice-description">Modernize infrastructure, integrations, or data systems.</span>
+                  <span class="choice-check" aria-hidden="true">✓</span>
+                </label>
+                <label class="choice-card">
+                  <input type="radio" name="goal" value="marketing">
+                  <span class="choice-icon" aria-hidden="true">↗</span>
+                  <span class="choice-title">Reach more of the right people</span>
+                  <span class="choice-description">Improve digital marketing, search visibility, or conversions.</span>
+                  <span class="choice-check" aria-hidden="true">✓</span>
+                </label>
+              </div>
+              <p class="validation-message" id="goal-error" role="alert" hidden>Please choose the outcome that best fits.</p>
+            </fieldset>
+
+            <fieldset class="step-panel" data-step="1" hidden>
+              <legend>Where are you in the journey?</legend>
+              <p class="question-hint">This helps us suggest a sensible way to get started.</p>
+              <div class="stage-list">
+                <label class="stage-card">
+                  <input type="radio" name="stage" value="exploring">
+                  <span class="stage-number">01</span>
+                  <span class="stage-content"><span class="choice-title">Exploring the opportunity</span><span class="choice-description">We have a challenge or idea and want to understand the options.</span></span>
+                  <span class="choice-check" aria-hidden="true">✓</span>
+                </label>
+                <label class="stage-card">
+                  <input type="radio" name="stage" value="planning">
+                  <span class="stage-number">02</span>
+                  <span class="stage-content"><span class="choice-title">Planning our next step</span><span class="choice-description">We know what we'd like to change and are shaping the approach.</span></span>
+                  <span class="choice-check" aria-hidden="true">✓</span>
+                </label>
+                <label class="stage-card">
+                  <input type="radio" name="stage" value="growing">
+                  <span class="stage-number">03</span>
+                  <span class="stage-content"><span class="choice-title">Ready to build or scale</span><span class="choice-description">We have a direction and are looking for a delivery partner.</span></span>
+                  <span class="choice-check" aria-hidden="true">✓</span>
+                </label>
+              </div>
+              <p class="validation-message" id="stage-error" role="alert" hidden>Please select the stage that feels closest.</p>
+            </fieldset>
+
+            <fieldset class="step-panel" data-step="2" hidden>
+              <legend>Anything else we should know?</legend>
+              <p class="question-hint">Share a little context so your first conversation can get straight to the useful bits. This is optional.</p>
+              <label class="visually-hidden" for="challenge">A short description of your challenge</label>
+              <textarea id="challenge" name="challenge" maxlength="400" placeholder="For example: Our team spends hours each week moving information between tools..." rows="5"></textarea>
+              <div class="text-meta"><span>Keep it brief — you can add more later.</span><span id="character-count">0 / 400</span></div>
+            </fieldset>
+
+            <div class="form-actions">
+              <button id="back-button" class="button button-quiet" type="button" hidden><span aria-hidden="true">←</span> Back</button>
+              <button id="next-button" class="button button-primary" type="button">Continue <span aria-hidden="true">→</span></button>
+            </div>
+          </form>
+
+          <section id="result-panel" class="result-panel" aria-live="polite" hidden>
+            <p class="result-kicker"><span aria-hidden="true">✦</span> YOUR STARTING POINT</p>
+            <h2 id="result-title" tabindex="-1"></h2>
+            <p id="result-description" class="result-description"></p>
+            <div class="recommendation-card">
+              <p class="recommendation-label">A good place to begin</p>
+              <h3 id="primary-service"></h3>
+              <p id="primary-reason"></p>
+              <div class="secondary-service"><span aria-hidden="true">+</span><span id="secondary-service"></span></div>
+            </div>
+            <div class="brief-card">
+              <div>
+                <p class="recommendation-label">YOUR PROJECT BRIEF</p>
+                <p id="brief-preview"></p>
+              </div>
+              <button id="copy-button" class="copy-button" type="button"><span aria-hidden="true">▢</span> Copy brief</button>
+            </div>
+            <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+            <div class="result-actions">
+              <a id="email-link" class="button button-primary" href="#">Start a conversation <span aria-hidden="true">↗</span></a>
+              <button id="restart-button" class="button button-quiet" type="button">Start over</button>
+            </div>
+          </section>
+        </div>
+
+        <aside class="finder-aside">
+          <div class="aside-orbit" aria-hidden="true"><span>c</span><i></i><i></i><i></i></div>
+          <p class="aside-label">A LITTLE LESS GUESSWORK</p>
+          <h2>Good work starts with the right question.</h2>
+          <p>Our teams work across AI automation, custom software, cloud systems, and digital growth. Tell us what you're aiming for and we'll help connect the dots.</p>
+          <div class="aside-divider"></div>
+          <p class="aside-note"><span class="note-icon" aria-hidden="true">◎</span> No budget forms. No sales pressure. Just a useful place to begin.</p>
+          <a class="aside-link" href="https://cynbit.in/services">See all services <span aria-hidden="true">→</span></a>
+        </aside>
+      </section>
+
+      <footer class="page-footer">
+        <span>Built for your next step.</span>
+        <a href="https://cynbit.in/">Cynbit Technologies <span aria-hidden="true">↗</span></a>
+      </footer>
+    </main>
+  </body>
+</html>
